@@ -1,3 +1,5 @@
+![AI Code Reviewer](banner.png)
+
 # diff-reviewer
 
 **Code review in two passes: deterministic rules catch the mechanical problems on every diff, then an LLM pass spends its attention on design and logic.**
