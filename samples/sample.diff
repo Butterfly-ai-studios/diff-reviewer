@@ -1,0 +1,19 @@
+diff --git a/app/payments.py b/app/payments.py
+--- a/app/payments.py
++++ b/app/payments.py
+@@ -10,6 +10,12 @@ def charge(card, amount):
+     if amount <= 0:
+         raise ValueError("amount must be positive")
++    api_key = "sk-live-9f2Kx71QpL"
++    try:
++        gateway.charge(card, amount, api_key)
++    except Exception: pass
++    print("charged", amount)
+     return gateway.charge(card, amount)
+diff --git a/app/util.py b/app/util.py
+--- a/app/util.py
++++ b/app/util.py
+@@ -1,3 +1,5 @@
+ def slugify(text):
+     # TODO: handle unicode later
+     return text.lower().replace(" ", "-")
